@@ -1,8 +1,7 @@
 ## dieuvitesse
 
-**Mobile engineering · 24 years**
+**Mobile engineering ·*
 
-Building for mobile since before there was an App Store.
 
 &nbsp;
 
